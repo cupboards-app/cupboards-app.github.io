@@ -62,7 +62,7 @@ main > section { padding-block: var(--section-space); }
 .sequence article { position: relative; border-top: 2px solid var(--thread); padding-top: 20px; }
 .sequence article::before { content: ""; position: absolute; top: -5px; left: 0; width: 8px; height: 8px; border-radius: 50%; background: var(--thread); }
 .sequence .inkmark { width: 44px; height: 44px; margin-bottom: 7px; color: var(--thread); }
-.sequence h2 { font: 600 1.15rem/1.25 var(--sans); letter-spacing: normal; }
+.sequence h3 { font: 600 1.15rem/1.25 var(--sans); letter-spacing: normal; }
 .sequence p { margin-top: 10px; font: 1.2rem/1.4 var(--serif); }
 .manuscript { display: grid; grid-template-columns: 1fr 3fr; gap: 36px; padding-block: 65px 76px; }
 .manuscript aside { display: grid; place-items: center; padding-right: 20px; border-right: 1px solid var(--rule); }
@@ -155,3 +155,5 @@ main > section { padding-block: var(--section-space); }
   .site-header nav, .site-footer, .skip, .toc { display: none; }
   .reading section { break-inside: avoid; }
 }
+
+#pattern-heading { font: 400 var(--display)/1.12 var(--serif); letter-spacing: -.025em; }
